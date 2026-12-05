@@ -1,4 +1,4 @@
-PACDI Site Sağlık Raporu — 2026-12-04 14:13 UTC
+PACDI Site Sağlık Raporu — 2026-12-05 15:03 UTC
 
 | beichtraum.de (beichtraum) | ✅ 200 | ✅ 200 | ✅ 200 | ⚠️ 404 | ⚠️ 410 |
 | 404:NotFound (Betreuer-Cockpit) | ⚠️ 000ERR | ⚠️ 000ERR | ⚠️ 000ERR | ⚠️ — | ⚠️ — |
